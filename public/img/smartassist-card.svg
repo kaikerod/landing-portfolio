@@ -1,0 +1,197 @@
+<svg width="960" height="600" viewBox="0 0 960 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="canvasBg" x1="0" y1="0" x2="960" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F2F1EE"/>
+      <stop offset="1" stop-color="#E5E4DF"/>
+    </linearGradient>
+    <clipPath id="windowClip">
+      <rect x="64" y="64" width="832" height="472" rx="20"/>
+    </clipPath>
+    <linearGradient id="darkSurfaceBg" x1="64" y1="64" x2="896" y2="536" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0F141D"/>
+      <stop offset="0.55" stop-color="#0C1018"/>
+      <stop offset="1" stop-color="#0B0F14"/>
+    </linearGradient>
+    <radialGradient id="emeraldGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 180) rotate(24) scale(310 220)">
+      <stop offset="0" stop-color="#25D366" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#25D366" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coralGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 440) rotate(-18) scale(300 220)">
+      <stop offset="0" stop-color="#FF6D5A" stop-opacity="0.11"/>
+      <stop offset="1" stop-color="#FF6D5A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Studio neutral backdrop -->
+  <rect width="960" height="600" fill="url(#canvasBg)"/>
+  <g stroke="#111111" stroke-opacity="0.045" stroke-width="1">
+    <path d="M0 120H960M0 240H960M0 360H960M0 480H960"/>
+    <path d="M160 0V600M320 0V600M480 0V600M640 0V600M800 0V600"/>
+  </g>
+
+  <!-- Main App Window Elevation -->
+  <g>
+    <rect x="54" y="88" width="852" height="476" rx="28" fill="#111111" fill-opacity="0.03"/>
+    <rect x="60" y="78" width="840" height="474" rx="24" fill="#111111" fill-opacity="0.045"/>
+    <rect x="66" y="70" width="828" height="472" rx="20" fill="#111111" fill-opacity="0.06"/>
+  </g>
+
+  <!-- Clipped Dark Minimalist App Window -->
+  <g clip-path="url(#windowClip)">
+    <rect x="64" y="64" width="832" height="472" fill="url(#darkSurfaceBg)"/>
+    <rect x="64" y="64" width="832" height="472" fill="url(#emeraldGlow)"/>
+    <rect x="64" y="64" width="832" height="472" fill="url(#coralGlow)"/>
+
+    <!-- Top App Bar -->
+    <rect x="64" y="64" width="832" height="54" fill="#111824"/>
+    <line x1="64" y1="118" x2="896" y2="118" stroke="#FFFFFF" stroke-opacity="0.08"/>
+
+    <!-- Brand & Subtitle -->
+    <rect x="88" y="79" width="22" height="22" rx="6" fill="#25D366"/>
+    <path d="M94.5 87.5C94.5 85.8431 95.8431 84.5 97.5 84.5H100.5C102.157 84.5 103.5 85.8431 103.5 87.5V90C103.5 91.6569 102.157 93 100.5 93H97.5L94.5 95.5V87.5Z" fill="#0B0F14"/>
+    <text x="119" y="95" fill="#F8FAFC" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="700" letter-spacing="-0.02em">Smart Assist AI</text>
+    <rect x="242" y="81" width="1" height="18" fill="#FFFFFF" fill-opacity="0.14"/>
+    <text x="255" y="94" fill="#94A3B8" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="12" font-weight="500">WhatsApp Hybrid Automation</text>
+
+    <!-- Header Right Pills -->
+    <rect x="608" y="77" width="146" height="26" rx="13" fill="#18212E" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <rect x="622" y="89" width="8" height="6.5" rx="1.5" stroke="#CBD5E1" stroke-width="1.3"/>
+    <path d="M623.8 89V87.3C623.8 86 624.8 85 626 85C627.2 85 628.2 86 628.2 87.3V89" stroke="#CBD5E1" stroke-width="1.3" stroke-linecap="round"/>
+    <text x="638" y="94" fill="#E2E8F0" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Private Case Study</text>
+
+    <rect x="764" y="77" width="112" height="26" rx="13" fill="#0F291E" stroke="#25D366" stroke-opacity="0.38"/>
+    <circle cx="778" cy="90" r="3.2" fill="#25D366"/>
+    <text x="789" y="94" fill="#DCFCE7" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">AI Active · Live</text>
+
+    <!-- Left Pane: Hybrid WhatsApp Chat -->
+    <rect x="88" y="134" width="416" height="382" rx="14" fill="#111720" stroke="#FFFFFF" stroke-opacity="0.08"/>
+
+    <!-- Chat Header -->
+    <path d="M88 148C88 140.268 94.268 134 102 134H490C497.732 134 504 140.268 504 148V178H88V148Z" fill="#141D26"/>
+    <line x1="88" y1="178" x2="504" y2="178" stroke="#FFFFFF" stroke-opacity="0.07"/>
+    <circle cx="112" cy="156" r="11" fill="#1E293B" stroke="#25D366" stroke-opacity="0.45"/>
+    <circle cx="112" cy="156" r="4" fill="#25D366"/>
+    <text x="131" y="154" fill="#F8FAFC" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600">Customer</text>
+    <text x="131" y="167" fill="#94A3B8" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="9.5">Online · WhatsApp DM</text>
+
+    <!-- Dual-state indicator pill -->
+    <rect x="350" y="145" width="140" height="22" rx="11" fill="#182230" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <circle cx="362" cy="156" r="3" fill="#25D366"/>
+    <text x="371" y="159.5" fill="#E2E8F0" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="600">AI Active</text>
+    <text x="418" y="159.5" fill="#64748B" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="9.5">→</text>
+    <circle cx="433" cy="156" r="3" fill="#FF6D5A"/>
+    <text x="441" y="159.5" fill="#FCA5A5" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="600">Human</text>
+
+    <!-- 3 Fragmented Incoming Messages -->
+    <rect x="104" y="188" width="52" height="24" rx="10" fill="#1E293B"/>
+    <text x="117" y="203.5" fill="#F8FAFC" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="500">Hi</text>
+
+    <rect x="104" y="217" width="140" height="24" rx="10" fill="#1E293B"/>
+    <text x="117" y="232.5" fill="#F8FAFC" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="500">I have a Galaxy S23</text>
+
+    <rect x="104" y="246" width="148" height="24" rx="10" fill="#1E293B"/>
+    <text x="117" y="261.5" fill="#F8FAFC" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="500">The screen is cracked</text>
+
+    <!-- Centered Debounce Pill -->
+    <rect x="192" y="280" width="208" height="20" rx="10" fill="#0F291E" stroke="#25D366" stroke-opacity="0.35"/>
+    <circle cx="206" cy="290" r="2.5" fill="#25D366"/>
+    <text x="215" y="293.5" fill="#86EFAC" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="600">4s Debounce · 3 messages merged</text>
+
+    <!-- Single Unified AI Reply Bubble -->
+    <rect x="166" y="310" width="322" height="58" rx="12" fill="#0F3A2B" stroke="#25D366" stroke-opacity="0.38"/>
+    <text x="180" y="328" fill="#F8FAFC" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="500">Hi! Physical screen damage is out of warranty.</text>
+    <text x="180" y="344" fill="#F8FAFC" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="500">Diagnostic fee applies — want to book intake?</text>
+    <text x="475" y="360" text-anchor="end" fill="#86EFAC" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="8.5" font-weight="600">AI · ✓✓</text>
+
+    <!-- Coral Handoff Divider Pill -->
+    <rect x="186" y="378" width="220" height="20" rx="10" fill="#2B191B" stroke="#FF6D5A" stroke-opacity="0.4"/>
+    <circle cx="200" cy="388" r="2.5" fill="#FF6D5A"/>
+    <text x="209" y="391.5" fill="#FCA5A5" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="600">Human Took Over · 1h Redis Lock</text>
+
+    <!-- Attendant Reply Bubble -->
+    <rect x="242" y="408" width="246" height="36" rx="12" fill="#232B3A" stroke="#FF6D5A" stroke-opacity="0.48"/>
+    <text x="256" y="427" fill="#F8FAFC" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="500">Got it — I&apos;ll take over from here.</text>
+    <text x="475" y="437" text-anchor="end" fill="#FCA5A5" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="8.5" font-weight="600">Human</text>
+
+    <!-- Bottom Input Bar (#ia command) -->
+    <rect x="104" y="456" width="384" height="44" rx="11" fill="#141D26" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <rect x="116" y="467" width="40" height="22" rx="6" fill="#0F291E" stroke="#25D366" stroke-opacity="0.45"/>
+    <text x="136" y="481.5" text-anchor="middle" fill="#4ADE80" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">#ia</text>
+    <text x="166" y="481.5" fill="#94A3B8" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="10.5">Returns chat to AI &amp; auto-deletes</text>
+    <text x="474" y="481.5" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">Zero-trace</text>
+
+    <!-- Right Pane: n8n & Redis Orchestration -->
+    <!-- Card 1: Orchestration -->
+    <rect x="520" y="134" width="352" height="148" rx="14" fill="#111720" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="536" y="156" fill="#94A3B8" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.08em">ORCHESTRATION · 3 WORKFLOWS</text>
+    <rect x="798" y="143" width="58" height="18" rx="9" fill="#0F291E" stroke="#25D366" stroke-opacity="0.3"/>
+    <text x="827" y="155" text-anchor="middle" fill="#4ADE80" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="9" font-weight="700">34 Nodes</text>
+
+    <!-- Step 1 -->
+    <rect x="536" y="168" width="320" height="22" rx="6" fill="#161E29"/>
+    <circle cx="548" cy="179" r="3" fill="#25D366"/>
+    <text x="559" y="182.5" fill="#E2E8F0" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="10" font-weight="600">WAHA Webhook (GOWS)</text>
+    <text x="846" y="182.5" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">fromMe / @lid</text>
+
+    <!-- Step 2 -->
+    <rect x="536" y="194" width="320" height="22" rx="6" fill="#161E29"/>
+    <circle cx="548" cy="205" r="3" fill="#25D366"/>
+    <text x="559" y="208.5" fill="#E2E8F0" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="10" font-weight="600">Redis Debounce &amp; Media Router</text>
+    <text x="846" y="208.5" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">4s batch</text>
+
+    <!-- Step 3 -->
+    <rect x="536" y="220" width="320" height="22" rx="6" fill="#161E29"/>
+    <circle cx="548" cy="231" r="3" fill="#25D366"/>
+    <text x="559" y="234.5" fill="#E2E8F0" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="10" font-weight="600">AI Agent + 8-Turn Memory</text>
+    <text x="846" y="234.5" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">Guardrails</text>
+
+    <!-- Step 4 -->
+    <rect x="536" y="246" width="320" height="22" rx="6" fill="#161E29"/>
+    <circle cx="548" cy="257" r="3" fill="#FF6D5A"/>
+    <text x="559" y="260.5" fill="#E2E8F0" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="10" font-weight="600">Human Handoff Tool &amp; Alerts</text>
+    <text x="846" y="260.5" text-anchor="end" fill="#FCA5A5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">wa.me + Group</text>
+
+    <!-- Card 2: Redis State Engine -->
+    <rect x="520" y="294" width="352" height="122" rx="14" fill="#111720" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="536" y="316" fill="#94A3B8" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.08em">REDIS STATE ENGINE</text>
+
+    <text x="536" y="338" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">chat_status:&lt;id&gt;</text>
+    <text x="856" y="338" text-anchor="end" fill="#FCA5A5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">human · 1h TTL</text>
+    <line x1="536" y1="346" x2="856" y2="346" stroke="#FFFFFF" stroke-opacity="0.05"/>
+
+    <text x="536" y="361" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">msg_buf:&lt;id&gt;</text>
+    <text x="856" y="361" text-anchor="end" fill="#86EFAC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">4s batch merge</text>
+    <line x1="536" y1="369" x2="856" y2="369" stroke="#FFFFFF" stroke-opacity="0.05"/>
+
+    <text x="536" y="384" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">bot_msg:&lt;id&gt;</text>
+    <text x="856" y="384" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">60s anti-loop</text>
+    <line x1="536" y1="392" x2="856" y2="392" stroke="#FFFFFF" stroke-opacity="0.05"/>
+
+    <text x="536" y="406" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">memory:&lt;id&gt;</text>
+    <text x="856" y="406" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">8-turn window</text>
+
+    <!-- Card 3: Self-Hosted Stack -->
+    <rect x="520" y="428" width="352" height="88" rx="14" fill="#111720" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="536" y="450" fill="#94A3B8" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.08em">SELF-HOSTED STACK</text>
+
+    <rect x="536" y="460" width="44" height="22" rx="6" fill="#182230" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <text x="558" y="474.5" text-anchor="middle" fill="#F8FAFC" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="10" font-weight="600">n8n</text>
+
+    <rect x="586" y="460" width="54" height="22" rx="6" fill="#182230" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <text x="613" y="474.5" text-anchor="middle" fill="#F8FAFC" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="10" font-weight="600">WAHA</text>
+
+    <rect x="646" y="460" width="52" height="22" rx="6" fill="#182230" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <text x="672" y="474.5" text-anchor="middle" fill="#F8FAFC" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="10" font-weight="600">Redis</text>
+
+    <rect x="704" y="460" width="78" height="22" rx="6" fill="#182230" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <text x="743" y="474.5" text-anchor="middle" fill="#F8FAFC" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="10" font-weight="600">PostgreSQL</text>
+
+    <rect x="788" y="460" width="64" height="22" rx="6" fill="#182230" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <text x="820" y="474.5" text-anchor="middle" fill="#F8FAFC" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="10" font-weight="600">Docker</text>
+
+    <text x="536" y="502" fill="#94A3B8" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="9.5">3x Auto-Retry · Error Alerting · Zero Vendor Lock-in</text>
+  </g>
+
+  <!-- Crisp Window Frame Border -->
+  <rect x="64.5" y="64.5" width="831" height="471" rx="19.5" stroke="#FFFFFF" stroke-opacity="0.1"/>
+</svg>

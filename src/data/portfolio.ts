@@ -1,4 +1,8 @@
-export type ProjectCategory = 'Full-Stack' | 'Frontend' | 'Python';
+export type ProjectCategory =
+  | 'Full-Stack'
+  | 'AI & Automation'
+  | 'Frontend'
+  | 'Python';
 
 export interface Project {
   id: string;
@@ -61,13 +65,13 @@ export const SITE_META: {
   role: 'Product-Minded Developer',
   availabilityText: 'Available for New Project',
   heroBio:
-    'Building clean web interfaces, full-stack operational tools, and scalable APIs with React, Next.js, TypeScript, Node.js, FastAPI, and PostgreSQL.',
+    'Building clean web interfaces, full-stack operational tools, scalable APIs, and self-hosted AI automations with React, Next.js, TypeScript, Node.js, FastAPI, n8n, Redis, and PostgreSQL.',
   aboutLead: 'Transforming ideas into purposeful, well-crafted code.',
   aboutBody:
-    'I am a developer who builds production-minded tools and personal projects across the stack — from Next.js and React interfaces to Node/Express, FastAPI, PostgreSQL/Prisma, and Dockerized workflows. Each project is an opportunity to solve real operational problems, ship cleanly, and sharpen the craft.',
+    'I am a developer who builds production-minded tools, AI-powered workflows, and personal projects across the stack — from Next.js and React interfaces to Node/Express, FastAPI, PostgreSQL/Prisma, n8n/Redis automations, and Dockerized deployments. Each project is an opportunity to solve real operational problems, ship cleanly, and sharpen the craft.',
   email: 'contato.kaikevinicius@gmail.com',
   portraitSrc: '/img/portrait.png',
-  statsSummary: '11 Projects · 5+ Core Techs · ∞ Curiosity',
+  statsSummary: '12 Projects · 6+ Core Techs · ∞ Curiosity',
 };
 
 export const SOCIAL_LINKS: SocialLink[] = [
@@ -129,24 +133,25 @@ export const PROJECTS: Project[] = [
     ],
   },
   {
-    id: 'repario',
-    slug: 'repario',
-    title: 'Repar.io',
-    category: 'Full-Stack',
+    id: 'smart-assist-ai',
+    slug: 'smart-assist-ai',
+    title: 'Smart Assist AI',
+    category: 'AI & Automation',
     featured: true,
+    isPrivate: true,
     shortDescription:
-      'Personal repair bench scheduling and Service Order (O.S.) manager with real-time overlap detection, daily load forecasting, and pending O.S. queues.',
+      'Self-hosted hybrid WhatsApp support architecture for a Samsung repair center, combining AI triage, 4-second Redis message debouncing, and seamless human handoff.',
     fullDescription:
-      'Repar.io is an internal bench scheduling and Service Order (O.S.) management app designed for repair technicians. Deployed privately for daily bench operations, it prevents schedule collisions through real-time overlap detection with amber conflict highlights and 1-click auto-adjust to the next free slot, pairs an interactive monthly calendar showing daily estimated repair load with a chronological daily agenda, tracks external ERP O.S. numbers, and keeps unscheduled orders organized in a dedicated pending queue.',
-    image: '/img/repario-card.svg',
-    tags: ['Next.js 16', 'TypeScript', 'Prisma', 'Tailwind CSS'],
-    focus: 'Bench Scheduling & Service Order Workflow',
-    githubUrl: 'https://github.com/kaikerod/Repar.io',
+      'Smart Assist AI is a private, self-hosted WhatsApp customer support automation built for a Samsung repair center using n8n, WAHA (GOWS), Redis, PostgreSQL, and Docker. It merges fragmented customer messages into single context-aware replies with natural typing indicators, classifies audio, uncaptioned media, and reactions before invoking the AI agent, and lets staff assume any conversation natively from WhatsApp Web or mobile while automatically silencing the bot and restoring AI triage on #ia or #fim.',
+    image: '/img/smartassist-card.svg',
+    tags: ['n8n', 'WAHA', 'Redis', 'Docker', 'PostgreSQL'],
+    focus: 'Private Case Study · Hybrid AI & WhatsApp Automation',
     buildHighlights: [
-      'Built on Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS v4, Lucide React, and date-fns with SQLite and Prisma ORM persistence.',
-      'Real-time bench overlap detection engine with amber conflict highlights and 1-click auto-adjust to the next available time slot.',
-      'Interactive monthly calendar computing daily estimated repair load alongside duration quick presets, chronological daily agenda, and external ERP O.S. number tracking.',
-      'Dedicated unscheduled pending O.S. queue with violet counters, smart reminders, instant search across O.S., client, device, and defect, and 1-click status transitions (Pending Schedule → Scheduled → On Bench → Done → Delivered / Canceled).',
+      'Three-Workflow Production Architecture: Separates a 34-node main WhatsApp pipeline, a published 4-node human-handoff tool sub-workflow, and a dedicated 2-node error-monitoring workflow.',
+      '4-Second Message Debounce & Natural Presence: Buffers rapid multi-message bursts in Redis (msg_buf / msg_last) into one unified prompt while triggering Send Seen and Start Typing ahead of AI generation.',
+      'Frictionless Human Handoff & Anti-Loop Guard: Detects attendant replies via message.any (fromMe), sets a renewable 1h Redis lock (chat_status), prevents bot echo loops (source === "api" + 60s bot_msg key), and clears memory on #ia / #fim while auto-deleting the command in WhatsApp.',
+      'Smart Media Routing & Decision Rules: Routes audio, uncaptioned media, stickers, and reactions before the AI agent, enforces clear repair-vs-purchase tool boundaries, and resolves @lid WhatsApp IDs into clickable wa.me support alerts.',
+      'Containerized Self-Hosted Resilience: Runs via Docker Compose with localhost-bound WAHA (GOWS) and n8n, PostgreSQL persistence, an 8-turn Redis chat memory window, 3x delivery retries, and non-blocking error handling on presence actions.',
     ],
   },
   {
@@ -169,6 +174,27 @@ export const PROJECTS: Project[] = [
       'Security, RBAC & LGPD: Built with bcrypt password hashing, JWT authentication, role-based access control for internal staff panels, and LGPD-compliant customer tracking via email/CPF or token link.',
       'Quotes & Public Showcase: Supports photo-backed intake, technician PDF quote delivery, client full/partial approval or rejection workflows, and an internally managed product and promotions showcase.',
       'Containerized Delivery: Packaged end-to-end with Docker Compose and Nginx reverse-proxy routing for consistent, isolated production deployments.',
+    ],
+  },
+  {
+    id: 'repario',
+    slug: 'repario',
+    title: 'Repar.io',
+    category: 'Full-Stack',
+    featured: false,
+    shortDescription:
+      'Personal repair bench scheduling and Service Order (O.S.) manager with real-time overlap detection, daily load forecasting, and pending O.S. queues.',
+    fullDescription:
+      'Repar.io is an internal bench scheduling and Service Order (O.S.) management app designed for repair technicians. Deployed privately for daily bench operations, it prevents schedule collisions through real-time overlap detection with amber conflict highlights and 1-click auto-adjust to the next free slot, pairs an interactive monthly calendar showing daily estimated repair load with a chronological daily agenda, tracks external ERP O.S. numbers, and keeps unscheduled orders organized in a dedicated pending queue.',
+    image: '/img/repario-card.svg',
+    tags: ['Next.js 16', 'TypeScript', 'Prisma', 'Tailwind CSS'],
+    focus: 'Bench Scheduling & Service Order Workflow',
+    githubUrl: 'https://github.com/kaikerod/Repar.io',
+    buildHighlights: [
+      'Built on Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS v4, Lucide React, and date-fns with SQLite and Prisma ORM persistence.',
+      'Real-time bench overlap detection engine with amber conflict highlights and 1-click auto-adjust to the next available time slot.',
+      'Interactive monthly calendar computing daily estimated repair load alongside duration quick presets, chronological daily agenda, and external ERP O.S. number tracking.',
+      'Dedicated unscheduled pending O.S. queue with violet counters, smart reminders, instant search across O.S., client, device, and defect, and 1-click status transitions (Pending Schedule → Scheduled → On Bench → Done → Delivered / Canceled).',
     ],
   },
   {
@@ -308,6 +334,15 @@ export const SERVICES: ServiceItem[] = [
     previewLabel: 'Smart Divi — Repair Center Platform',
   },
   {
+    id: 'ai-workflow-automation',
+    title: 'AI & WORKFLOW AUTOMATION',
+    description:
+      'Self-hosted AI agents, WhatsApp automation pipelines, and Redis-backed human-handoff systems engineered for low-latency triage and reliable production operations.',
+    highlights: ['n8n & WAHA', 'AI Agents & Tools', 'Redis State & Debounce', 'Human Handoff'],
+    previewImage: '/img/smartassist-card.svg',
+    previewLabel: 'Smart Assist AI — Hybrid WhatsApp Support',
+  },
+  {
     id: 'operational-tools',
     title: 'OPERATIONAL TOOLS',
     description:
@@ -345,10 +380,18 @@ export const STACK_ITEMS: StackItem[] = [
     previewCaption: 'Smart Divi — Express 5 Monorepo',
   },
   {
+    id: 'n8n-waha-redis',
+    title: 'n8n, WAHA & Redis',
+    role: 'Self-hosted AI agents, message debouncing & human-handoff workflows',
+    projectsLabel: 'Smart Assist AI',
+    previewImage: '/img/smartassist-card.svg',
+    previewCaption: 'Smart Assist AI — Hybrid WhatsApp Automation',
+  },
+  {
     id: 'postgresql-prisma-sqlite',
     title: 'PostgreSQL, Prisma & SQLite',
     role: 'Relational schemas, audit logs & hybrid serverless storage',
-    projectsLabel: 'Smart Divi · Repar.io · PartSync · Sales Dash',
+    projectsLabel: 'Smart Divi · Smart Assist AI · Repar.io · PartSync · Sales Dash',
     previewImage: '/img/partsync-card.svg',
     previewCaption: 'PartSync — Hybrid SQLite & Neon DB',
   },
@@ -356,7 +399,7 @@ export const STACK_ITEMS: StackItem[] = [
     id: 'docker-deployment',
     title: 'Docker, Nginx & Vercel',
     role: 'Containerized deployments & serverless API workflows',
-    projectsLabel: 'Smart Divi · PartSync · Parserly',
+    projectsLabel: 'Smart Divi · Smart Assist AI · PartSync · Parserly',
     previewImage: '/img/parserly-card.svg',
     previewCaption: 'Parserly — Production Full-Stack SaaS',
   },
