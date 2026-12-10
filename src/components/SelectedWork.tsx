@@ -7,7 +7,13 @@ import type { Project, ProjectCategory } from '../data/portfolio';
 
 type FilterOption = 'All' | ProjectCategory;
 
-const FILTER_OPTIONS: FilterOption[] = ['All', 'Full-Stack', 'Frontend', 'Python'];
+const FILTER_OPTIONS: FilterOption[] = [
+  'All',
+  'Full-Stack',
+  'AI & Automation',
+  'Frontend',
+  'Python',
+];
 
 export function SelectedWork({
   onSelectProject,
